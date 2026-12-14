@@ -6,6 +6,6 @@
 # `Add description here`
 
 # How to install.
-`Warning! Turtle-Controller node nodejs part is not ready to be downloaded and run without extra setup.`
+`Warning! Turtle-Controllers nodejs part does not have a simple installer yet, so only try if you have some experience with nodejs.`
 
 To install this github repository in CC-Tweaked you must first run `pastebin run dgrAh4CY` to install gitGet then run `gitGet install MavricMC/CC-TurtleController`.
